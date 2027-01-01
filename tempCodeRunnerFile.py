@@ -1,6 +1,12 @@
+ 
     
-# i = 1
-# while i <= 50:
-#         print(i)
-        
-#         i+= 1
+num = int(input("Enter number: "))
+
+reverse = 0
+
+while num > 0:
+    digit = num % 10
+    reverse = reverse * 10 + digit
+    num = num // 10
+
+print("Reverse:", reverse)
